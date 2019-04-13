@@ -24,3 +24,4 @@ Basic repository structure for current and future development.
             * Documentation.md
             * Documentation.html
             * Documentation.txt
+        * **ItemName.sln**           
